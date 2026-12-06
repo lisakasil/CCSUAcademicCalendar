@@ -20,25 +20,6 @@ try:
 except Exception as e:
     print("Logo Error:", e) # I had trouble with the AttributeError ANTIALIAS, so I replaced it
 
-# This part of the code has issues. Removing it makes the program run.
-# Make white background transparent
-# image = image.convert("RGBA")
-# data_img = image.getdata()
-# newData = []
-
-# for item in data:
-    #     if item[:3] == (255, 255, 255):
-    #         newData.append((255, 255, 255, 0))
-    #     else:
-#         newData.append(item)
-
-# image.putdata(newData)
-# image.save("transparent.png")
-# logo = Image.open("transparent.png")
-# logo = ImageTk.PhotoImage(logo)
-# logoLabel = Label(window,image=logo1,bg="light blue")
-# logoLabel.place(x=10, y=10)
-
 # Read CSV file data
 data = pd.read_csv("CCSU_Fall_2026_Academic_Calendar.csv")
 
